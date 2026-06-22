@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ SplitBill — Fair Bill Splitting Calculator
 
-## Getting Started
+A fast, mobile-friendly bill splitting calculator built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**. No backend, no paid services, fully deployable on Vercel's free Hobby plan.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- **Equal Split** — divide the total evenly with proper paise-accurate rounding
+- **Itemized / Unequal Split** — assign amounts or percentages per person, with live validation
+- **Tip & Tax fields** — add tip % and GST % before splitting
+- **Running total indicator** — warns when assigned amounts don't match the bill
+- **Dynamic people management** — add/remove people (minimum 2)
+- **Reset button** — clears all inputs in one click
+- **Fully responsive** — mobile-first design, great at restaurants
+
+---
+
+## 🚀 Run Locally
+
+### Prerequisites
+- Node.js 18+ and npm
+
+### Steps
 
 ```bash
+# 1. Clone the repo
+git clone https://github.com/YOUR_USERNAME/bill-splitter.git
+cd bill-splitter
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏗️ Build for Production
 
-## Learn More
+```bash
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ☁️ Deploy on Vercel (Free)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this repo to GitHub (public or private).
+2. Go to [vercel.com](https://vercel.com) → **Add New Project**.
+3. Import your GitHub repo.
+4. Leave all settings as default — Vercel auto-detects Next.js.
+5. Click **Deploy**. Done! 🎉
 
-## Deploy on Vercel
+No environment variables needed. Zero config.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🗂️ Project Structure
+
+```
+bill-splitter/
+├── src/
+│   └── app/
+│       ├── layout.tsx       # Root layout + metadata/SEO
+│       ├── page.tsx         # Main bill splitter UI
+│       └── globals.css      # Design system + animations
+├── public/
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── README.md
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer      | Technology                          |
+|------------|-------------------------------------|
+| Framework  | Next.js 15 (App Router)             |
+| Language   | TypeScript                          |
+| Styling    | Tailwind CSS v4 + Vanilla CSS       |
+| Hosting    | Vercel (free Hobby plan)            |
+| Backend    | None — 100% client-side             |
+
+---
+
+## 👤 Author
+
+**Pranav Gundam** · pranavgundam666@gmail.com
+
+Built for [Digital Heroes](https://digitalheroesco.com) ⚡
